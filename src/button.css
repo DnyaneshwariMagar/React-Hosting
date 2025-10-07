@@ -1,0 +1,37 @@
+.btn {
+    margin: 10px;
+    border: none;
+    border-radius: 15px;
+    padding: 5px 20px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: red;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: rgb(144, 124, 124);
+    color: white;
+}
+
+.btn-tertiary {
+    background-color: aquamarine;
+    color: black;
+}
+
+.btn-small{
+    font-size: 12px;
+
+}
+
+.btn-md{
+    font-size: 16px;
+}
+
+.btn-lg{
+    font-size: 20px;
+    padding: 10px 30px;
+    border-radius: 50px;
+}
